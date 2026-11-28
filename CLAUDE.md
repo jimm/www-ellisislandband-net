@@ -25,7 +25,7 @@ Jekyll site for https://ellisislandrock.com. Generated HTML is in `_site` (ignor
 ### Key Details
 
 **BandHelper Integration:**
-- Schedule: Fetches calendar feed, marks gigs as private (either name == "Private Event" or some gig fields are not present)
+- Schedule: Fetches calendar feed, marks gigs as private (either name is "Private Event" or "Private Party", or some gig fields are not present)
 - Song list: Fetches smart list, filters out "Learning" songs, sortable columns
 - Both fall back to local JSON files (updated hourly by cron)
 - Custom fields: `custom_cC99h9` (description), `custom_CCMx5n` (poster URL), `custom_Kz3bz0` (poster alt)

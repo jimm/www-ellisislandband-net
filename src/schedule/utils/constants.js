@@ -14,6 +14,7 @@ export const CATEGORY_ACOUSTIC = 'Acoustic Gig';
 
 // Display constants
 export const PRIVATE_EVENT_NAME = 'Private Event';
+export const PRIVATE_EVENT_NAMES = [PRIVATE_EVENT_NAME, 'Private Party'];
 export const ACOUSTIC_NOTES = ' (Acoustic)';
 
 // BandHelper custom field mappings

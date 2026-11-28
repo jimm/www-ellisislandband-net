@@ -1,4 +1,4 @@
-import { MONTHS, CATEGORY_FULL_BAND, CATEGORY_ACOUSTIC, PRIVATE_EVENT_NAME, CUSTOM_FIELDS } from './constants.js';
+import { MONTHS, CATEGORY_FULL_BAND, CATEGORY_ACOUSTIC, PRIVATE_EVENT_NAME, PRIVATE_EVENT_NAMES, CUSTOM_FIELDS } from './constants.js';
 import { htmlUnescape } from '../../shared/utils/htmlHelpers.js';
 
 /**
@@ -77,10 +77,10 @@ export function shouldDisplayGig(gig) {
  * @returns {Object} Processed gig with additional computed properties
  */
 export function processGig(gig) {
-  // A gig is private if its name is PRIVATE_EVENT_NAME or if it doesn't
+  // A gig is private if its name is in PRIVATE_EVENT_NAMES or if it doesn't
   // have the fields that are hidden by the "Hide Details" checkbox on
   // BandHelper.
-  const is_private = gig.name === PRIVATE_EVENT_NAME || gig[CUSTOM_FIELDS.DESCRIPTION] === undefined;
+  const is_private = PRIVATE_EVENT_NAMES.includes(gig.name) || gig[CUSTOM_FIELDS.DESCRIPTION] === undefined;
   // If it's a private gig, make sure the display name says so.
   const name = is_private ? PRIVATE_EVENT_NAME : gig.name;
   return {
