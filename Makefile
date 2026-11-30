@@ -29,7 +29,7 @@ server:				## Run the Jekyl server
 build:				## Build React bundles and HTML files
 	npm run build
 	bundle exec jekyll build
-	cd _site && rm -rf $(JSON_FILES) Makefile .DS_Store .localized README.md scripts
+	cd _site > /dev/null && rm -rf $(JSON_FILES) Makefile .DS_Store .localized README.md scripts
 
 .PHONY: refresh-feeds
 refresh-feeds:			## Refresh the site's JSON feed files
